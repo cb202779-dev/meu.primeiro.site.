@@ -1,27 +1,44 @@
+/* Estilo Moderno Zinc & Black */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #18181b; /* Este é o Zinc bem escuro */
+    color: #f4f4f5; /* Texto quase branco para dar leitura */
     text-align: center;
     padding: 50px;
+    margin: 0;
 }
 
 header {
-    background-color: #333;
-    color: white;
-    padding: 20px;
-    border-radius: 10px;
+    background-color: #09090b; /* Preto absoluto */
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #27272a; /* Borda sutil em cinza */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #fafafa;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #a1a1aa; /* Cinza médio para subtítulos */
 }
 
 button {
-    background-color: #28a745;
-    color: white;
+    background-color: #f4f4f5; /* Botão Zinc claro/Branco */
+    color: #09090b; /* Texto preto no botão */
     border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
     cursor: pointer;
-    margin-top: 20px;
+    margin-top: 25px;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #218838;
+    background-color: #d4d4d8; /* Cinza um pouco mais escuro ao passar o mouse */
+    transform: scale(1.05); /* Efeito de aumentar levemente */
 }
